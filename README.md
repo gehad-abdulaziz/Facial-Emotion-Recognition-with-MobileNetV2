@@ -107,7 +107,3 @@ pip install tensorflow scikit-learn matplotlib seaborn
 After two-phase training, the model is evaluated on the held-out test set with a full classification report and confusion matrix. The best checkpoint is saved automatically via `ModelCheckpoint`.
 
 ---
-
-## License
-
-This project is open-source and available under the [MIT License](LICENSE).
